@@ -388,5 +388,25 @@
         "source": "GitHub",
         "profile_url": "https://github.com/atyagi22949",
         "date_extracted": "2026-11-01"
+    },
+    {
+        "id": 242169565,
+        "name": "Sabarinathan K",
+        "email": "k.sabari.developer@gmail.com",
+        "role": "fresher web developer",
+        "location": "Ariyalur, Tamil nadu, India (Open to Relocate)",
+        "source": "GitHub",
+        "profile_url": "https://github.com/sabarinathan1310",
+        "date_extracted": "2026-12-03"
+    },
+    {
+        "id": 169440774,
+        "name": "Asif Ansari | AI & Full Stack Developer",
+        "email": "asifansari8894@gmail.com",
+        "role": "fresher web developer",
+        "location": "Delhi, India",
+        "source": "GitHub",
+        "profile_url": "https://github.com/asifansari8755",
+        "date_extracted": "2026-12-03"
     }
 ]
